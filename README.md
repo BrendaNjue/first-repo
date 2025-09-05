@@ -1,2 +1,2 @@
 # first-repo
-Learning new things is af un thing for me
+Learning new things is a fun thing for me.
